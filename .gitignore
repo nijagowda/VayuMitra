@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/dist-ssr/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+
+# Office temp
+~$*
+
+# Local secrets
+.env
+.env.*
+!.env.example
